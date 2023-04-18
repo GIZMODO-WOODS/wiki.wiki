@@ -3,6 +3,7 @@
 # 目次
 * Projects
 * Issues
+* 2FA（2段階認証）
 
 # Projects
 ここはあなたが参加している組織`GIZMODO-WOODS`です。レポジトリ内や組織のページ上部には`Projects`というボタンがあり、そこから`モデレーターボード`にアクセスできます。
@@ -19,3 +20,16 @@
 会議が終了したら、`Close`をしましょう。コメント入力欄の右下のCommentボタンの左に`Close issue`か`Close with comment`というボタンがあります。
 
 ボタンを押すと、問題が解決したことになり自動でモデレーターボードの`Done`に移動します。
+
+# 2FA（2段階認証）
+当組織に参加する際、2FA（2段階認証）の登録を**必須**としています。
+
+右上のユーザーアイコン（スマホの方は左上のハンバーガーメニュー）から`Settings`→`Password and authentication`→`Two-factor authentication`で設定ができます。
+
+Authenticator app: Google Authenticatorなどの6桁の数字を使ったワンタイムパスワードです。
+
+SMS/Text message: SMSを使ったワンタイムパスワードです。
+
+Security keys: FIDO認証です。パスキーに対応しています。
+
+GitHub Mobile: GitHub公式アプリを使用する方法です。
