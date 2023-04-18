@@ -9,7 +9,7 @@
 # 2FA（2段階認証）
 当組織に参加する際、2FA（2段階認証）の登録を**必須**としています。
 
-右上のユーザーアイコン（スマホの方は左上のハンバーガーメニュー）から`Settings`→`Password and authentication`→`Two-factor authentication`で設定ができます。
+右上のユーザーアイコン（スマホの方は左上のハンバーガーメニュー）から`Settings`→`Password and authentication`→`Two-factor authentication`で設定ができます。（上の2つのうち1つは登録必須です。）
 
 Authenticator app: Google Authenticatorなどの6桁の数字を使ったワンタイムパスワードです。
 
