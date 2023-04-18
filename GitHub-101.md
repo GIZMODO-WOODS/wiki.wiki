@@ -11,9 +11,9 @@
 
 右上のユーザーアイコン（スマホの方は左上のハンバーガーメニュー）から`Settings`→`Password and authentication`→`Two-factor authentication`で設定ができます。（上の2つのうち1つは登録必須です。）
 
-Authenticator app: Google Authenticatorなどの6桁の数字を使ったワンタイムパスワードです。（必須）
+**Authenticator app**: Google Authenticatorなどの6桁の数字を使ったワンタイムパスワードです。**（必須）**
 
-SMS/Text message: SMSを使ったワンタイムパスワードです。（必須）
+**SMS/Text message**: SMSを使ったワンタイムパスワードです。**（必須）**
 
 Security keys: FIDO認証です。パスキーに対応しています。
 
